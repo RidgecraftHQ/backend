@@ -6,7 +6,20 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "express": "^4.18.2",
-    "body-parser": "^1.20.2"
-  }
+    "body-parser": "^1.20.2",
+    "express": "^4.22.2"
+  },
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RidgecraftHQ/backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RidgecraftHQ/backend/issues"
+  },
+  "homepage": "https://github.com/RidgecraftHQ/backend#readme"
 }
